@@ -1,0 +1,247 @@
+[
+ {
+  "id": "cs-2025-s1",
+  "title": "GATE CS 2025 \u00b7 Set 1",
+  "year": 2025,
+  "paper": "https://media.geeksforgeeks.org/wp-content/uploads/20250414103654373749/GATE-CS-2025-Set-1-Master-Question-Paper.pdf",
+  "key": "https://media.geeksforgeeks.org/wp-content/uploads/20250414103654373134/GATE-CS-2025-Set-1-Answer-Key.pdf"
+ },
+ {
+  "id": "cs-2025-s2",
+  "title": "GATE CS 2025 \u00b7 Set 2",
+  "year": 2025,
+  "paper": "https://media.geeksforgeeks.org/wp-content/uploads/20250414103654374715/GATE-CS-2025-Set-2-Master-Question-Paper.pdf",
+  "key": "https://media.geeksforgeeks.org/wp-content/uploads/20250414103654374474/GATE-CS-2025-Set-2-Answer-Key.pdf"
+ },
+ {
+  "id": "cs-2024-s1",
+  "title": "GATE CS 2024 \u00b7 Set 1",
+  "year": 2024,
+  "paper": "https://media.geeksforgeeks.org/wp-content/uploads/20240328120758/CS124S5.pdf",
+  "key": "https://media.geeksforgeeks.org/wp-content/uploads/20240328120617/CS1FinalAnswerKey.pdf"
+ },
+ {
+  "id": "cs-2024-s2",
+  "title": "GATE CS 2024 \u00b7 Set 2",
+  "year": 2024,
+  "paper": "https://media.geeksforgeeks.org/wp-content/uploads/20240328120853/CS224S6.pdf",
+  "key": "https://media.geeksforgeeks.org/wp-content/uploads/20240328120651/CS2FinalAnswerKey.pdf"
+ },
+ {
+  "id": "cs-2023",
+  "title": "GATE CS 2023",
+  "year": 2023,
+  "paper": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20230804115257/GATE-20231.pdf",
+  "key": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20230804115248/gate-2023-Answer-Key1.pdf"
+ },
+ {
+  "id": "cs-2022",
+  "title": "GATE CS 2022",
+  "year": 2022,
+  "paper": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20230804115241/GATE-2022-part-1.pdf",
+  "key": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20230804115244/GATE-2022-part-2.pdf"
+ },
+ {
+  "id": "cs-2021-s1",
+  "title": "GATE CS 2021 \u00b7 Set 1",
+  "year": 2021,
+  "paper": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005201108/GATE2021_QP_CS-1.pdf",
+  "key": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204320/2021-CS1-S5-Keys.pdf"
+ },
+ {
+  "id": "cs-2021-s2",
+  "title": "GATE CS 2021 \u00b7 Set 2",
+  "year": 2021,
+  "paper": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005201154/GATE2021_QP_CS-2.pdf",
+  "key": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204347/2021-CS2-S6-Keys.pdf"
+ },
+ {
+  "id": "cs-2020",
+  "title": "GATE CS 2020",
+  "year": 2020,
+  "paper": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005201357/GATE-CS-2020-Original-Paper.pdf",
+  "key": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204916/GATE-CS-2020-Official-Keys.pdf"
+ },
+ {
+  "id": "cs-2019",
+  "title": "GATE CS 2019",
+  "year": 2019,
+  "paper": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005201436/2019_CS_Paper1.pdf",
+  "key": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204953/2019-Keys1.pdf"
+ },
+ {
+  "id": "cs-2018",
+  "title": "GATE CS 2018",
+  "year": 2018,
+  "paper": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005201506/GATE2018.pdf",
+  "key": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005205031/Keys2018.pdf"
+ },
+ {
+  "id": "cs-2017-s1",
+  "title": "GATE CS 2017 \u00b7 Set 1",
+  "year": 2017,
+  "paper": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005201915/GATE2017-Set-1_compressed1.pdf",
+  "key": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005205110/GATE2017-Set-1.pdf"
+ },
+ {
+  "id": "cs-2017-s2",
+  "title": "GATE CS 2017 \u00b7 Set 2",
+  "year": 2017,
+  "paper": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005202055/GATE2017-Set-2_compressed.pdf",
+  "key": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005205158/GATE2017-Set-2.pdf"
+ },
+ {
+  "id": "cs-2016-s1",
+  "title": "GATE CS 2016 \u00b7 Set 1",
+  "year": 2016,
+  "paper": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005202156/GATE2016-Set-1.pdf",
+  "key": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005205238/2016CS-1_AnsKey.pdf"
+ },
+ {
+  "id": "cs-2016-s2",
+  "title": "GATE CS 2016 \u00b7 Set 2",
+  "year": 2016,
+  "paper": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005202226/GATE2016-Set-2.pdf",
+  "key": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005205308/2016CS-2_AnsKey.pdf"
+ },
+ {
+  "id": "cs-2015-s1",
+  "title": "GATE CS 2015 \u00b7 Set 1",
+  "year": 2015,
+  "paper": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005202308/GATE2015-Set-1.pdf",
+  "key": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005205446/2015CS_S05_compressed.pdf"
+ },
+ {
+  "id": "cs-2015-s2",
+  "title": "GATE CS 2015 \u00b7 Set 2",
+  "year": 2015,
+  "paper": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005202336/GATE2015-Set-2.pdf",
+  "key": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005205713/2015CS_S06_compressed.pdf"
+ },
+ {
+  "id": "cs-2015-s3",
+  "title": "GATE CS 2015 \u00b7 Set 3",
+  "year": 2015,
+  "paper": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005202414/GATE2015-Set-3.pdf",
+  "key": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005205831/2015CS_S07_compressed.pdf"
+ },
+ {
+  "id": "cs-2014-s1",
+  "title": "GATE CS 2014 \u00b7 Set 1",
+  "year": 2014,
+  "paper": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005202448/GATE2014-Set-1.pdf",
+  "key": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005205916/2014Key_CS_01.pdf"
+ },
+ {
+  "id": "cs-2014-s2",
+  "title": "GATE CS 2014 \u00b7 Set 2",
+  "year": 2014,
+  "paper": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005202522/GATE2014-Set-2.pdf",
+  "key": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005205944/2014Key_CS_02.pdf"
+ },
+ {
+  "id": "cs-2014-s3",
+  "title": "GATE CS 2014 \u00b7 Set 3",
+  "year": 2014,
+  "paper": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005202559/GATE2014-Set-3.pdf",
+  "key": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005210023/2014Key_CS_03.pdf"
+ },
+ {
+  "id": "cs-2013",
+  "title": "GATE CS 2013",
+  "year": 2013,
+  "paper": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005202631/GATE2013.pdf",
+  "key": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005210048/Key_CS_2013.pdf"
+ },
+ {
+  "id": "cs-2012",
+  "title": "GATE CS 2012",
+  "year": 2012,
+  "paper": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005202656/GATE2012.pdf",
+  "key": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005210114/Key_CS_2012.pdf"
+ },
+ {
+  "id": "cs-2011",
+  "title": "GATE CS 2011",
+  "year": 2011,
+  "paper": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005202724/GATE2011.pdf",
+  "key": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005210140/Key2011.pdf"
+ },
+ {
+  "id": "cs-2010",
+  "title": "GATE CS 2010",
+  "year": 2010,
+  "paper": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005202752/GATE2010.pdf",
+  "key": null
+ },
+ {
+  "id": "cs-2009",
+  "title": "GATE CS 2009",
+  "year": 2009,
+  "paper": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005202818/GATE2009.pdf",
+  "key": null
+ },
+ {
+  "id": "cs-2008",
+  "title": "GATE CS 2008",
+  "year": 2008,
+  "paper": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005202849/GATE2008.pdf",
+  "key": null
+ },
+ {
+  "id": "cs-2007",
+  "title": "GATE CS 2007",
+  "year": 2007,
+  "paper": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005202950/GATE2007.pdf",
+  "key": null
+ },
+ {
+  "id": "cs-2006",
+  "title": "GATE CS 2006",
+  "year": 2006,
+  "paper": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203119/GATE2006.pdf",
+  "key": null
+ },
+ {
+  "id": "cs-2005",
+  "title": "GATE CS 2005",
+  "year": 2005,
+  "paper": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203225/GATE2005.pdf",
+  "key": null
+ },
+ {
+  "id": "cs-2004",
+  "title": "GATE CS 2004",
+  "year": 2004,
+  "paper": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203330/GATE2004.pdf",
+  "key": null
+ },
+ {
+  "id": "cs-2003",
+  "title": "GATE CS 2003",
+  "year": 2003,
+  "paper": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203452/GATE2003.pdf",
+  "key": null
+ },
+ {
+  "id": "cs-2002",
+  "title": "GATE CS 2002",
+  "year": 2002,
+  "paper": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203519/GATE2002.pdf",
+  "key": null
+ },
+ {
+  "id": "cs-2001",
+  "title": "GATE CS 2001",
+  "year": 2001,
+  "paper": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203551/GATE2001.pdf",
+  "key": null
+ },
+ {
+  "id": "cs-2000",
+  "title": "GATE CS 2000",
+  "year": 2000,
+  "paper": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203732/GATE2000_compressed-1.pdf",
+  "key": null
+ }
+]

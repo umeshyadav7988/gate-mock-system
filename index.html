@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GATE CS mock tests</title>
+<meta name="description" content="Full-length GATE CS previous-year papers as timed mock tests, with auto scoring and subject-wise practice.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="gut" id="top">
+  <a href="#/" class="brand">GATE CS mock</a>
+  <span id="htitle"></span>
+  <button id="calcBtn" hidden>Calculator</button>
+  <span id="clock" hidden>3:00:00</span>
+</header>
+<div id="view"></div>
+
+<div id="calc" hidden>
+  <div class="top">Calculator (drag to move) <button id="calcX">Close</button></div>
+  <div id="cexpr"></div><div id="cval">0</div>
+  <div class="deg"><label><input type="radio" name="ang" value="deg" checked> Deg</label><label><input type="radio" name="ang" value="rad"> Rad</label></div>
+  <div class="keys" id="keys"></div>
+</div>
+<div class="veil" id="dlg" hidden><div class="box" id="dlgBox"></div></div>
+<script src="app.js"></script>
+</body>
+</html>
