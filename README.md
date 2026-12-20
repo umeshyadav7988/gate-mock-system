@@ -44,7 +44,7 @@ Practise GATE CSE previous-year papers as full-length, timed mock tests in an ex
 
 ## Deploy on Vercel
 
-The site needs no install or build command. [`vercel.json`](vercel.json) sets the caching and security headers. [`.vercelignore`](.vercelignore) keeps `tools/`, `.github/` and this README out of the deployment.
+All Vercel settings live in [`vercel.json`](vercel.json), so the dashboard defaults don't matter. Its build command copies `index.html`, `style.css`, `app.js` and `papers/` into `public/`, and Vercel serves only that folder. It also sets the caching and security headers. [`.vercelignore`](.vercelignore) keeps `tools/` and `.github/` out of the upload.
 
 ### 1. Allow the workflow to commit
 
@@ -53,9 +53,8 @@ In the GitHub repo, open **Settings → Actions → General → Workflow permiss
 ### 2. Import the project into Vercel
 
 1. In Vercel, choose **Add New → Project** and import this repo.
-2. Set **Framework Preset** to **Other**.
-3. Leave **Build Command** and **Output Directory** empty.
-4. Click **Deploy**.
+2. Keep **Root Directory** as `./` (the repo root).
+3. Click **Deploy**. The framework, build and output settings come from `vercel.json`.
 
 ### 3. Build the papers
 
@@ -166,7 +165,7 @@ Subject codes: `GA` `EM` `DM` `DL` `COA` `PDS` `ALGO` `TOC` `CD` `OS` `DBMS` `CN
 │   └── requirements.txt             # Python dependencies
 ├── .github/workflows/
 │   └── build-and-deploy.yml         # builds papers/ on GitHub
-├── vercel.json                      # Vercel headers and settings
+├── vercel.json                      # Vercel build, output and headers
 └── .vercelignore                    # files kept out of the deployment
 ```
 
