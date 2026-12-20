@@ -2,7 +2,7 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
   "installCommand": "echo 'no install needed'",
-  "buildCommand": "echo \"build dir: $(pwd)\"; ls -A; S=\"\"; for d in . .. ../..; do if [ -f \"$d/index.html\" ] && [ -f \"$d/app.js\" ]; then S=\"$d\"; break; fi; done; if [ -z \"$S\" ]; then echo \"site files not found near $(pwd)\"; exit 1; fi; echo \"site root: $(cd \"$S\" && pwd)\"; rm -rf public && mkdir public && cp -R \"$S/index.html\" \"$S/style.css\" \"$S/app.js\" \"$S/papers\" public/ && echo \"public/: $(ls public)\"",
+  "buildCommand": "pwd;for d in . .. ../..;do [ -f $d/app.js ]&&S=$d&&break;done;echo \"site: $S\";mkdir -p public;cp -R $S/index.html $S/style.css $S/app.js $S/papers public/",
   "outputDirectory": "public",
   "cleanUrls": true,
   "trailingSlash": false,
