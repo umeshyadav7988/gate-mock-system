@@ -1,0 +1,124 @@
+{
+"id": "cs-2021-s2",
+"title": "GATE CS 2021 · Set 2",
+"year": 2021,
+"minutes": 180,
+"scored": true,
+"total": 10,
+"questions": [
+{
+"n": 1,
+"img": "q/q1.png",
+"sec": "CS",
+"subj": "OTHER",
+"t": "MCQ",
+"m": 1,
+"k": [
+"C"
+]
+},
+{
+"n": 2,
+"img": "q/q2.png",
+"sec": "CS",
+"subj": "OTHER",
+"t": "MCQ",
+"m": 1,
+"k": [
+"C"
+]
+},
+{
+"n": 3,
+"img": "q/q3.png",
+"sec": "CS",
+"subj": "OTHER",
+"t": "MCQ",
+"m": 1,
+"k": [
+"C"
+]
+},
+{
+"n": 4,
+"img": "q/q4.png",
+"sec": "CS",
+"subj": "OTHER",
+"t": "MCQ",
+"m": 1,
+"k": [
+"C"
+]
+},
+{
+"n": 5,
+"img": "q/q5.png",
+"sec": "CS",
+"subj": "OTHER",
+"t": "MCQ",
+"m": 1,
+"k": [
+"A"
+]
+},
+{
+"n": 6,
+"img": "q/q6.png",
+"sec": "CS",
+"subj": "CN",
+"t": "MCQ",
+"m": 1,
+"k": [
+"D"
+]
+},
+{
+"n": 7,
+"img": "q/q7.png",
+"sec": "CS",
+"subj": "OTHER",
+"t": "MCQ",
+"m": 1,
+"k": [
+"C"
+]
+},
+{
+"n": 8,
+"img": "q/q8.png",
+"sec": "CS",
+"subj": "OTHER",
+"t": "MCQ",
+"m": 1,
+"k": [
+"B"
+]
+},
+{
+"n": 9,
+"img": "q/q9.png",
+"sec": "CS",
+"subj": "OTHER",
+"t": "MCQ",
+"m": 1,
+"k": [
+"C"
+]
+},
+{
+"n": 10,
+"img": "q/q10.png",
+"sec": "CS",
+"subj": "OTHER",
+"t": "MCQ",
+"m": 1,
+"k": [
+"C"
+]
+}
+],
+"warnings": [
+"questions in key but not found in paper: [11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55]"
+],
+"source": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005201154/GATE2021_QP_CS-2.pdf"
+}

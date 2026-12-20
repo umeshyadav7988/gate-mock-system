@@ -1,0 +1,20 @@
+{
+"id": "cs-2006",
+"title": "GATE CS 2006",
+"year": 2006,
+"minutes": 180,
+"scored": false,
+"total": 1,
+"questions": [
+{
+"n": 76,
+"img": "q/q76.png",
+"sec": "CS",
+"subj": "OS",
+"t": "MCQ",
+"m": 1
+}
+],
+"warnings": [],
+"source": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203119/GATE2006.pdf"
+}

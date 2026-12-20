@@ -8,5 +8,225 @@
   "total": 100,
   "minutes": 180,
   "warnings": 0
+ },
+ {
+  "id": "cs-2025-s2",
+  "title": "GATE CS 2025 · Set 2",
+  "year": 2025,
+  "count": 65,
+  "scored": true,
+  "total": 100,
+  "minutes": 180,
+  "warnings": 0
+ },
+ {
+  "id": "cs-2024-s1",
+  "title": "GATE CS 2024 · Set 1",
+  "year": 2024,
+  "count": 65,
+  "scored": true,
+  "total": 100,
+  "minutes": 180,
+  "warnings": 0
+ },
+ {
+  "id": "cs-2024-s2",
+  "title": "GATE CS 2024 · Set 2",
+  "year": 2024,
+  "count": 65,
+  "scored": true,
+  "total": 100,
+  "minutes": 180,
+  "warnings": 0
+ },
+ {
+  "id": "cs-2023",
+  "title": "GATE CS 2023",
+  "year": 2023,
+  "count": 65,
+  "scored": true,
+  "total": 100,
+  "minutes": 180,
+  "warnings": 0
+ },
+ {
+  "id": "cs-2022",
+  "title": "GATE CS 2022",
+  "year": 2022,
+  "count": 65,
+  "scored": true,
+  "total": 100,
+  "minutes": 180,
+  "warnings": 0
+ },
+ {
+  "id": "cs-2021-s1",
+  "title": "GATE CS 2021 · Set 1",
+  "year": 2021,
+  "count": 10,
+  "scored": true,
+  "total": 10,
+  "minutes": 180,
+  "warnings": 1
+ },
+ {
+  "id": "cs-2021-s2",
+  "title": "GATE CS 2021 · Set 2",
+  "year": 2021,
+  "count": 10,
+  "scored": true,
+  "total": 10,
+  "minutes": 180,
+  "warnings": 1
+ },
+ {
+  "id": "cs-2020",
+  "title": "GATE CS 2020",
+  "year": 2020,
+  "count": 55,
+  "scored": true,
+  "total": 85,
+  "minutes": 180,
+  "warnings": 0
+ },
+ {
+  "id": "cs-2019",
+  "title": "GATE CS 2019",
+  "year": 2019,
+  "count": 55,
+  "scored": true,
+  "total": 85,
+  "minutes": 180,
+  "warnings": 0
+ },
+ {
+  "id": "cs-2018",
+  "title": "GATE CS 2018",
+  "year": 2018,
+  "count": 55,
+  "scored": true,
+  "total": 85,
+  "minutes": 180,
+  "warnings": 0
+ },
+ {
+  "id": "cs-2016-s1",
+  "title": "GATE CS 2016 · Set 1",
+  "year": 2016,
+  "count": 55,
+  "scored": true,
+  "total": 85,
+  "minutes": 180,
+  "warnings": 0
+ },
+ {
+  "id": "cs-2016-s2",
+  "title": "GATE CS 2016 · Set 2",
+  "year": 2016,
+  "count": 55,
+  "scored": true,
+  "total": 85,
+  "minutes": 180,
+  "warnings": 0
+ },
+ {
+  "id": "cs-2015-s1",
+  "title": "GATE CS 2015 · Set 1",
+  "year": 2015,
+  "count": 38,
+  "scored": false,
+  "total": 38,
+  "minutes": 180,
+  "warnings": 0
+ },
+ {
+  "id": "cs-2015-s2",
+  "title": "GATE CS 2015 · Set 2",
+  "year": 2015,
+  "count": 38,
+  "scored": false,
+  "total": 38,
+  "minutes": 180,
+  "warnings": 0
+ },
+ {
+  "id": "cs-2015-s3",
+  "title": "GATE CS 2015 · Set 3",
+  "year": 2015,
+  "count": 38,
+  "scored": false,
+  "total": 38,
+  "minutes": 180,
+  "warnings": 0
+ },
+ {
+  "id": "cs-2014-s1",
+  "title": "GATE CS 2014 · Set 1",
+  "year": 2014,
+  "count": 53,
+  "scored": false,
+  "total": 53,
+  "minutes": 180,
+  "warnings": 0
+ },
+ {
+  "id": "cs-2014-s2",
+  "title": "GATE CS 2014 · Set 2",
+  "year": 2014,
+  "count": 53,
+  "scored": false,
+  "total": 53,
+  "minutes": 180,
+  "warnings": 0
+ },
+ {
+  "id": "cs-2014-s3",
+  "title": "GATE CS 2014 · Set 3",
+  "year": 2014,
+  "count": 54,
+  "scored": false,
+  "total": 54,
+  "minutes": 180,
+  "warnings": 0
+ },
+ {
+  "id": "cs-2013",
+  "title": "GATE CS 2013",
+  "year": 2013,
+  "count": 65,
+  "scored": false,
+  "total": 100,
+  "minutes": 180,
+  "warnings": 0
+ },
+ {
+  "id": "cs-2012",
+  "title": "GATE CS 2012",
+  "year": 2012,
+  "count": 65,
+  "scored": false,
+  "total": 100,
+  "minutes": 180,
+  "warnings": 0
+ },
+ {
+  "id": "cs-2006",
+  "title": "GATE CS 2006",
+  "year": 2006,
+  "count": 1,
+  "scored": false,
+  "total": 1,
+  "minutes": 180,
+  "warnings": 0
+ },
+ {
+  "id": "cs-2001",
+  "title": "GATE CS 2001",
+  "year": 2001,
+  "count": 1,
+  "scored": false,
+  "total": 1,
+  "minutes": 180,
+  "warnings": 0
  }
 ]

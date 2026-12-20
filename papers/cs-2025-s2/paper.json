@@ -1,0 +1,762 @@
+{
+"id": "cs-2025-s2",
+"title": "GATE CS 2025 · Set 2",
+"year": 2025,
+"minutes": 180,
+"scored": true,
+"total": 100,
+"questions": [
+{
+"n": 1,
+"img": "q/q1.png",
+"sec": "GA",
+"subj": "GA",
+"t": "MCQ",
+"m": 1,
+"k": [
+"C"
+]
+},
+{
+"n": 2,
+"img": "q/q2.png",
+"sec": "GA",
+"subj": "GA",
+"t": "MCQ",
+"m": 1,
+"k": [
+"C"
+]
+},
+{
+"n": 3,
+"img": "q/q3.png",
+"sec": "GA",
+"subj": "GA",
+"t": "MCQ",
+"m": 1,
+"k": [
+"A"
+]
+},
+{
+"n": 4,
+"img": "q/q4.png",
+"sec": "GA",
+"subj": "GA",
+"t": "MCQ",
+"m": 1,
+"k": [
+"A"
+]
+},
+{
+"n": 5,
+"img": "q/q5.png",
+"sec": "GA",
+"subj": "GA",
+"t": "MCQ",
+"m": 1,
+"k": [
+"B"
+]
+},
+{
+"n": 6,
+"img": "q/q6.png",
+"sec": "GA",
+"subj": "GA",
+"t": "MCQ",
+"m": 2,
+"k": [
+"B"
+]
+},
+{
+"n": 7,
+"img": "q/q7.png",
+"sec": "GA",
+"subj": "GA",
+"t": "MCQ",
+"m": 2,
+"k": [
+"B"
+]
+},
+{
+"n": 8,
+"img": "q/q8.png",
+"sec": "GA",
+"subj": "GA",
+"t": "MCQ",
+"m": 2,
+"k": [
+"A"
+]
+},
+{
+"n": 9,
+"img": "q/q9.png",
+"sec": "GA",
+"subj": "GA",
+"t": "MCQ",
+"m": 2,
+"k": [
+"D"
+]
+},
+{
+"n": 10,
+"img": "q/q10.png",
+"sec": "GA",
+"subj": "GA",
+"t": "MCQ",
+"m": 2,
+"k": [
+"C"
+]
+},
+{
+"n": 11,
+"img": "q/q11.png",
+"sec": "CS",
+"subj": "OTHER",
+"t": "MCQ",
+"m": 1,
+"k": [
+"C"
+]
+},
+{
+"n": 12,
+"img": "q/q12.png",
+"sec": "CS",
+"subj": "EM",
+"t": "MCQ",
+"m": 1,
+"k": [
+"A"
+]
+},
+{
+"n": 13,
+"img": "q/q13.png",
+"sec": "CS",
+"subj": "PDS",
+"t": "MCQ",
+"m": 1,
+"k": [
+"B"
+]
+},
+{
+"n": 14,
+"img": "q/q14.png",
+"sec": "CS",
+"subj": "EM",
+"t": "MCQ",
+"m": 1,
+"k": [
+"A"
+]
+},
+{
+"n": 15,
+"img": "q/q15.png",
+"sec": "CS",
+"subj": "DM",
+"t": "MCQ",
+"m": 1,
+"k": [
+"A"
+]
+},
+{
+"n": 16,
+"img": "q/q16.png",
+"sec": "CS",
+"subj": "CN",
+"t": "MCQ",
+"m": 1,
+"k": [
+"B"
+]
+},
+{
+"n": 17,
+"img": "q/q17.png",
+"sec": "CS",
+"subj": "CN",
+"t": "MCQ",
+"m": 1,
+"k": [
+"A"
+]
+},
+{
+"n": 18,
+"img": "q/q18.png",
+"sec": "CS",
+"subj": "CN",
+"t": "MCQ",
+"m": 1,
+"k": [
+"D"
+]
+},
+{
+"n": 19,
+"img": "q/q19.png",
+"sec": "CS",
+"subj": "PDS",
+"t": "MCQ",
+"m": 1,
+"k": [
+"D"
+]
+},
+{
+"n": 20,
+"img": "q/q20.png",
+"sec": "CS",
+"subj": "ALGO",
+"t": "MCQ",
+"m": 1,
+"k": [
+"A"
+]
+},
+{
+"n": 21,
+"img": "q/q21.png",
+"sec": "CS",
+"subj": "CD",
+"t": "MCQ",
+"m": 1,
+"k": [
+"C"
+]
+},
+{
+"n": 22,
+"img": "q/q22.png",
+"sec": "CS",
+"subj": "CD",
+"t": "MCQ",
+"m": 1,
+"k": [
+"C"
+]
+},
+{
+"n": 23,
+"img": "q/q23.png",
+"sec": "CS",
+"subj": "CN",
+"t": "MCQ",
+"m": 1,
+"k": [
+"D"
+]
+},
+{
+"n": 24,
+"img": "q/q24.png",
+"sec": "CS",
+"subj": "TOC",
+"t": "MCQ",
+"m": 1,
+"k": [
+"A"
+]
+},
+{
+"n": 25,
+"img": "q/q25.png",
+"sec": "CS",
+"subj": "TOC",
+"t": "MCQ",
+"m": 1,
+"k": [
+"D"
+]
+},
+{
+"n": 26,
+"img": "q/q26.png",
+"sec": "CS",
+"subj": "OS",
+"t": "MCQ",
+"m": 1,
+"k": [
+"D"
+]
+},
+{
+"n": 27,
+"img": "q/q27.png",
+"sec": "CS",
+"subj": "DBMS",
+"t": "MSQ",
+"m": 1,
+"k": [
+"B",
+"C"
+]
+},
+{
+"n": 28,
+"img": "q/q28.png",
+"sec": "CS",
+"subj": "COA",
+"t": "MSQ",
+"m": 1,
+"k": [
+"D"
+]
+},
+{
+"n": 29,
+"img": "q/q29.png",
+"sec": "CS",
+"subj": "ALGO",
+"t": "MSQ",
+"m": 1,
+"k": [
+"B",
+"C",
+"D"
+]
+},
+{
+"n": 30,
+"img": "q/q30.png",
+"sec": "CS",
+"subj": "TOC",
+"t": "MSQ",
+"m": 1,
+"k": [
+"B",
+"C"
+]
+},
+{
+"n": 31,
+"img": "q/q31.png",
+"sec": "CS",
+"subj": "DL",
+"t": "MSQ",
+"m": 1,
+"k": [
+"A",
+"B",
+"C"
+]
+},
+{
+"n": 32,
+"img": "q/q32.png",
+"sec": "CS",
+"subj": "ALGO",
+"t": "NAT",
+"m": 1,
+"k": [
+13.0,
+13.0
+]
+},
+{
+"n": 33,
+"img": "q/q33.png",
+"sec": "CS",
+"subj": "PDS",
+"t": "NAT",
+"m": 1,
+"k": [
+21.0,
+21.0
+]
+},
+{
+"n": 34,
+"img": "q/q34.png",
+"sec": "CS",
+"subj": "DL",
+"t": "NAT",
+"m": 1,
+"k": [
+250.0,
+250.0
+]
+},
+{
+"n": 35,
+"img": "q/q35.png",
+"sec": "CS",
+"subj": "PDS",
+"t": "NAT",
+"m": 1,
+"k": [
+4.0,
+4.0
+]
+},
+{
+"n": 36,
+"img": "q/q36.png",
+"sec": "CS",
+"subj": "CN",
+"t": "MCQ",
+"m": 2,
+"k": [
+"A"
+]
+},
+{
+"n": 37,
+"img": "q/q37.png",
+"sec": "CS",
+"subj": "CN",
+"t": "MCQ",
+"m": 2,
+"k": [
+"C"
+]
+},
+{
+"n": 38,
+"img": "q/q38.png",
+"sec": "CS",
+"subj": "ALGO",
+"t": "MCQ",
+"m": 2,
+"k": [
+"A"
+]
+},
+{
+"n": 39,
+"img": "q/q39.png",
+"sec": "CS",
+"subj": "COA",
+"t": "MCQ",
+"m": 2,
+"k": [
+"A"
+]
+},
+{
+"n": 40,
+"img": "q/q40.png",
+"sec": "CS",
+"subj": "CD",
+"t": "MCQ",
+"m": 2,
+"k": [
+"C"
+]
+},
+{
+"n": 41,
+"img": "q/q41.png",
+"sec": "CS",
+"subj": "ALGO",
+"t": "MCQ",
+"m": 2,
+"k": [
+"D"
+]
+},
+{
+"n": 42,
+"img": "q/q42.png",
+"sec": "CS",
+"subj": "DM",
+"t": "MSQ",
+"m": 2,
+"k": [
+"B",
+"C"
+]
+},
+{
+"n": 43,
+"img": "q/q43.png",
+"sec": "CS",
+"subj": "DL",
+"t": "MSQ",
+"m": 2,
+"k": [
+"A",
+"D"
+]
+},
+{
+"n": 44,
+"img": "q/q44.png",
+"sec": "CS",
+"subj": "EM",
+"t": "MSQ",
+"m": 2,
+"k": [
+"A",
+"B",
+"C"
+]
+},
+{
+"n": 45,
+"img": "q/q45.png",
+"sec": "CS",
+"subj": "PDS",
+"t": "MSQ",
+"m": 2,
+"k": [
+"A"
+]
+},
+{
+"n": 46,
+"img": "q/q46.png",
+"sec": "CS",
+"subj": "DBMS",
+"t": "MSQ",
+"m": 2,
+"k": [
+"C",
+"D"
+]
+},
+{
+"n": 47,
+"img": "q/q47.png",
+"sec": "CS",
+"subj": "OS",
+"t": "MSQ",
+"m": 2,
+"k": [
+"D"
+]
+},
+{
+"n": 48,
+"img": "q/q48.png",
+"sec": "CS",
+"subj": "OS",
+"t": "MSQ",
+"m": 2,
+"k": [
+"C",
+"D"
+]
+},
+{
+"n": 49,
+"img": "q/q49.png",
+"sec": "CS",
+"subj": "DL",
+"t": "MSQ",
+"m": 2,
+"k": [
+"A",
+"B",
+"C"
+]
+},
+{
+"n": 50,
+"img": "q/q50.png",
+"sec": "CS",
+"subj": "DL",
+"t": "MSQ",
+"m": 2,
+"k": [
+"B",
+"C",
+"D"
+]
+},
+{
+"n": 51,
+"img": "q/q51.png",
+"sec": "CS",
+"subj": "CD",
+"t": "MSQ",
+"m": 2,
+"k": [
+"C",
+"D"
+]
+},
+{
+"n": 52,
+"img": "q/q52.png",
+"sec": "CS",
+"subj": "TOC",
+"t": "MSQ",
+"m": 2,
+"k": [
+"A",
+"C"
+]
+},
+{
+"n": 53,
+"img": "q/q53.png",
+"sec": "CS",
+"subj": "DBMS",
+"t": "MSQ",
+"m": 2,
+"k": [
+"B"
+]
+},
+{
+"n": 54,
+"img": "q/q54.png",
+"sec": "CS",
+"subj": "DBMS",
+"t": "MSQ",
+"m": 2,
+"k": [
+"A",
+"C",
+"D"
+]
+},
+{
+"n": 55,
+"img": "q/q55.png",
+"sec": "CS",
+"subj": "COA",
+"t": "NAT",
+"m": 2,
+"k": [
+4.0,
+4.0
+]
+},
+{
+"n": 56,
+"img": "q/q56.png",
+"sec": "CS",
+"subj": "COA",
+"t": "NAT",
+"m": 2,
+"k": [
+260.2,
+261.2
+]
+},
+{
+"n": 57,
+"img": "q/q57.png",
+"sec": "CS",
+"subj": "PDS",
+"t": "NAT",
+"m": 2,
+"k": [
+33.0,
+33.0
+]
+},
+{
+"n": 58,
+"img": "q/q58.png",
+"sec": "CS",
+"subj": "OS",
+"t": "NAT",
+"m": 2,
+"k": [
+11.0,
+11.0
+]
+},
+{
+"n": 59,
+"img": "q/q59.png",
+"sec": "CS",
+"subj": "ALGO",
+"t": "NAT",
+"m": 2,
+"k": [
+6.0,
+6.0
+]
+},
+{
+"n": 60,
+"img": "q/q60.png",
+"sec": "CS",
+"subj": "TOC",
+"t": "NAT",
+"m": 2,
+"k": [
+6.0,
+6.0
+]
+},
+{
+"n": 61,
+"img": "q/q61.png",
+"sec": "CS",
+"subj": "COA",
+"t": "NAT",
+"m": 2,
+"k": [
+3.0,
+3.0
+]
+},
+{
+"n": 62,
+"img": "q/q62.png",
+"sec": "CS",
+"subj": "PDS",
+"t": "NAT",
+"m": 2,
+"k": [
+111.0,
+111.0
+]
+},
+{
+"n": 63,
+"img": "q/q63.png",
+"sec": "CS",
+"subj": "PDS",
+"t": "NAT",
+"m": 2,
+"k": [
+46.0,
+46.0
+]
+},
+{
+"n": 64,
+"img": "q/q64.png",
+"sec": "CS",
+"subj": "EM",
+"t": "NAT",
+"m": 2,
+"k": [
+0.5,
+0.5
+]
+},
+{
+"n": 65,
+"img": "q/q65.png",
+"sec": "CS",
+"subj": "EM",
+"t": "NAT",
+"m": 2,
+"k": [
+0.7,
+0.8
+]
+}
+],
+"warnings": [],
+"source": "https://media.geeksforgeeks.org/wp-content/uploads/20250414103654374715/GATE-CS-2025-Set-2-Master-Question-Paper.pdf"
+}

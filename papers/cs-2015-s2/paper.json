@@ -1,0 +1,316 @@
+{
+"id": "cs-2015-s2",
+"title": "GATE CS 2015 · Set 2",
+"year": 2015,
+"minutes": 180,
+"scored": false,
+"total": 38,
+"questions": [
+{
+"n": 1,
+"img": "q/q1.png",
+"sec": "CS",
+"subj": "OTHER",
+"t": "MCQ",
+"m": 1
+},
+{
+"n": 2,
+"img": "q/q2.png",
+"sec": "CS",
+"subj": "OTHER",
+"t": "MCQ",
+"m": 1
+},
+{
+"n": 3,
+"img": "q/q3.png",
+"sec": "CS",
+"subj": "OTHER",
+"t": "MCQ",
+"m": 1
+},
+{
+"n": 4,
+"img": "q/q4.png",
+"sec": "CS",
+"subj": "OTHER",
+"t": "MCQ",
+"m": 1
+},
+{
+"n": 6,
+"img": "q/q6.png",
+"sec": "CS",
+"subj": "OTHER",
+"t": "MCQ",
+"m": 1
+},
+{
+"n": 7,
+"img": "q/q7.png",
+"sec": "CS",
+"subj": "OTHER",
+"t": "MCQ",
+"m": 1
+},
+{
+"n": 9,
+"img": "q/q9.png",
+"sec": "CS",
+"subj": "OTHER",
+"t": "MCQ",
+"m": 1
+},
+{
+"n": 10,
+"img": "q/q10.png",
+"sec": "CS",
+"subj": "OTHER",
+"t": "MCQ",
+"m": 1
+},
+{
+"n": 12,
+"img": "q/q12.png",
+"sec": "CS",
+"subj": "OTHER",
+"t": "MCQ",
+"m": 1
+},
+{
+"n": 13,
+"img": "q/q13.png",
+"sec": "CS",
+"subj": "OTHER",
+"t": "MCQ",
+"m": 1
+},
+{
+"n": 15,
+"img": "q/q15.png",
+"sec": "CS",
+"subj": "OTHER",
+"t": "MCQ",
+"m": 1
+},
+{
+"n": 16,
+"img": "q/q16.png",
+"sec": "CS",
+"subj": "OTHER",
+"t": "MCQ",
+"m": 1
+},
+{
+"n": 17,
+"img": "q/q17.png",
+"sec": "CS",
+"subj": "OTHER",
+"t": "MCQ",
+"m": 1
+},
+{
+"n": 19,
+"img": "q/q19.png",
+"sec": "CS",
+"subj": "OTHER",
+"t": "MCQ",
+"m": 1
+},
+{
+"n": 20,
+"img": "q/q20.png",
+"sec": "CS",
+"subj": "OTHER",
+"t": "MCQ",
+"m": 1
+},
+{
+"n": 21,
+"img": "q/q21.png",
+"sec": "CS",
+"subj": "OTHER",
+"t": "MCQ",
+"m": 1
+},
+{
+"n": 23,
+"img": "q/q23.png",
+"sec": "CS",
+"subj": "OTHER",
+"t": "MCQ",
+"m": 1
+},
+{
+"n": 24,
+"img": "q/q24.png",
+"sec": "CS",
+"subj": "OTHER",
+"t": "MCQ",
+"m": 1
+},
+{
+"n": 25,
+"img": "q/q25.png",
+"sec": "CS",
+"subj": "OTHER",
+"t": "MCQ",
+"m": 1
+},
+{
+"n": 26,
+"img": "q/q26.png",
+"sec": "CS",
+"subj": "OTHER",
+"t": "MCQ",
+"m": 1
+},
+{
+"n": 28,
+"img": "q/q28.png",
+"sec": "CS",
+"subj": "OTHER",
+"t": "MCQ",
+"m": 1
+},
+{
+"n": 29,
+"img": "q/q29.png",
+"sec": "CS",
+"subj": "OTHER",
+"t": "MCQ",
+"m": 1
+},
+{
+"n": 31,
+"img": "q/q31.png",
+"sec": "CS",
+"subj": "OTHER",
+"t": "MCQ",
+"m": 1
+},
+{
+"n": 32,
+"img": "q/q32.png",
+"sec": "CS",
+"subj": "OTHER",
+"t": "MCQ",
+"m": 1
+},
+{
+"n": 34,
+"img": "q/q34.png",
+"sec": "CS",
+"subj": "OTHER",
+"t": "MCQ",
+"m": 1
+},
+{
+"n": 35,
+"img": "q/q35.png",
+"sec": "CS",
+"subj": "OTHER",
+"t": "MCQ",
+"m": 1
+},
+{
+"n": 37,
+"img": "q/q37.png",
+"sec": "CS",
+"subj": "OTHER",
+"t": "MCQ",
+"m": 1
+},
+{
+"n": 40,
+"img": "q/q40.png",
+"sec": "CS",
+"subj": "OTHER",
+"t": "MCQ",
+"m": 1
+},
+{
+"n": 42,
+"img": "q/q42.png",
+"sec": "CS",
+"subj": "OTHER",
+"t": "MCQ",
+"m": 1
+},
+{
+"n": 44,
+"img": "q/q44.png",
+"sec": "CS",
+"subj": "OTHER",
+"t": "MCQ",
+"m": 1
+},
+{
+"n": 46,
+"img": "q/q46.png",
+"sec": "CS",
+"subj": "OTHER",
+"t": "MCQ",
+"m": 1
+},
+{
+"n": 48,
+"img": "q/q48.png",
+"sec": "CS",
+"subj": "OTHER",
+"t": "MCQ",
+"m": 1
+},
+{
+"n": 49,
+"img": "q/q49.png",
+"sec": "CS",
+"subj": "OTHER",
+"t": "MCQ",
+"m": 1
+},
+{
+"n": 50,
+"img": "q/q50.png",
+"sec": "CS",
+"subj": "OTHER",
+"t": "MCQ",
+"m": 1
+},
+{
+"n": 51,
+"img": "q/q51.png",
+"sec": "CS",
+"subj": "OTHER",
+"t": "MCQ",
+"m": 1
+},
+{
+"n": 53,
+"img": "q/q53.png",
+"sec": "CS",
+"subj": "OTHER",
+"t": "MCQ",
+"m": 1
+},
+{
+"n": 54,
+"img": "q/q54.png",
+"sec": "CS",
+"subj": "OTHER",
+"t": "MCQ",
+"m": 1
+},
+{
+"n": 55,
+"img": "q/q55.png",
+"sec": "CS",
+"subj": "OTHER",
+"t": "MCQ",
+"m": 1
+}
+],
+"warnings": [],
+"source": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005202336/GATE2015-Set-2.pdf"
+}
