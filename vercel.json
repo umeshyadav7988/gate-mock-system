@@ -4,8 +4,6 @@
   "installCommand": "echo 'no install needed'",
   "buildCommand": "pwd;for d in . .. ../..;do [ -f $d/app.js ]&&S=$d&&break;done;echo \"site: $S\";mkdir -p public;cp -R $S/index.html $S/style.css $S/app.js $S/papers public/",
   "outputDirectory": "public",
-  "cleanUrls": true,
-  "trailingSlash": false,
   "headers": [
     {
       "source": "/papers/:id/q/(.*)",
